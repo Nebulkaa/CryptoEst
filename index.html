@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>CoiniX — Лучшие криптобиржи для Эстонии</title>
+  <link rel="canonical" href="https://coinix.eu">
   <meta name="robots" content="index, follow">
   <meta name="description" content="Сравнение и рейтинг лучших криптовалютных бирж для жителей Эстонии. Независимый анализ, советы, комиссии и удобство." />
   <meta name="keywords" content="криптовалюта, биржи, эстония, криптобиржа, обмен, рейтинг, сравнение, комиссия">
@@ -849,7 +850,14 @@
           <td>
             <img src="${exchange.logo}" width="32" alt="${exchange.name}" loading="lazy"><br>${exchange.name}
             <div class="open-account">
-              <a href="${exchange.refLink}" target="_blank" class="open-account-btn">Открыть счёт</a>
+              <a 
+                href="${exchange.refLink}" 
+                target="_blank" 
+                class="open-account-btn"
+                onclick="gtag('event', 'affiliate_click', {exchange: '${exchange.id}'});"
+              >
+                Открыть счёт
+              </a>
             </div>
           </td>
           <td>${exchange.makerFee} / ${exchange.takerFee}</td>
